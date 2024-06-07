@@ -11,6 +11,10 @@ Datum oplevering: 21-06-24
 
 Dept Agency is een internationaal digitaal bureau dat bedrijven helpt hun online aanwezigheid en groei te versterken. Ze bieden diverse diensten aan, zoals digitale marketing, technologieontwikkeling, design, en data-analyse. Ze werken met zowel start-ups als grote, bekende merken. Dept staat bekend om hun unieke aanpak, waarbij ze creativiteit, technologie en data combineren om op maat gemaakte oplossingen te leveren die perfect aansluiten bij de behoeften van hun klanten. Hun expertise omvat onder andere het ontwikkelen van e-commerce platforms, optimaliseren van digitale strategieën, en creëren van innovatieve digitale ervaringen.
 
+## aanleiding
+
+Dept wil graag een weerpagina ontwikkelen waarbij gebruikers de temperatuur van de dag, de weersverwachting voor de week en welke activiteiten ze wel en niet kunnen doen op basis van het weer kunnen zien. Met deze pagina wil depth graag een persoonlijke touch geven aan hun gebruikers
+
 
 
 ## De opdracht
