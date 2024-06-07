@@ -25,3 +25,5 @@ Het fijne aan deze opdracht is , is dat ze ons al een voorbeeld hebben gegeven o
 
 ![IMG_0C3A8E3B68C4-1](https://github.com/rileyesther/proof-of-concept/assets/144009597/4c7b0c42-9b8c-40ab-8d16-9dcfe9680e3e)
 
+We hebben toegang gekregen tot hun figma waar alles instaat van hun styleguide.
+
