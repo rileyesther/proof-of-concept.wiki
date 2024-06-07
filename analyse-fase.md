@@ -13,7 +13,7 @@ Dept Agency is een internationaal digitaal bureau dat bedrijven helpt hun online
 
 ## aanleiding
 
-Dept wil graag een weerpagina ontwikkelen waarbij gebruikers de temperatuur van de dag, de weersverwachting voor de week en welke activiteiten ze wel en niet kunnen doen op basis van het weer kunnen zien. Met deze pagina wil depth graag een persoonlijke touch geven aan hun gebruikers
+Dept wil graag een weerpagina ontwikkelen waarbij gebruikers de temperatuur van de dag, de weersverwachting voor de week en welke activiteiten ze wel en niet kunnen doen op basis van het weer kunnen zien. Met deze pagina wil depth graag een persoonlijke touch geven aan hun gebruikers. 
 
 
 
