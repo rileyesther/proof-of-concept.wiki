@@ -20,3 +20,8 @@ Het doel is dat we een website maken, die dient als weerplanner, de bedoeling is
 
 Subdoelen
 Als we tijd over hebben kunnen we ons focussen op een pop up die je krijgt wanneer je drukt op een van de activiteiten die er zijn, de bedoeling is daar ook mee dat je wat meer informatie krijgt over de activiteit en dat er een carrousel is met verschillende plaatjes van die activiteit. 
+
+Het fijne aan deze opdracht is , is dat ze ons al een voorbeeld hebben gegeven over hoe ze willen dat de pagina eruit ziet.
+
+![IMG_0C3A8E3B68C4-1](https://github.com/rileyesther/proof-of-concept/assets/144009597/4c7b0c42-9b8c-40ab-8d16-9dcfe9680e3e)
+
