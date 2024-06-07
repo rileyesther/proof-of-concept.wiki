@@ -4,9 +4,13 @@
 ## De opdracht gever
 
 dept agency:https://www.deptagency.com/nl-nl/
+
 Adres: Generaal Vetterstraat 66, 1059 BW Amsterdam
+
 Contactpersoon: Menno de vries
+
 Datum aanvang: 03-06-24
+
 Datum oplevering: 21-06-24
 
 Dept Agency is een internationaal digitaal bureau dat bedrijven helpt hun online aanwezigheid en groei te versterken. Ze bieden diverse diensten aan, zoals digitale marketing, technologieontwikkeling, design, en data-analyse. Ze werken met zowel start-ups als grote, bekende merken. Dept staat bekend om hun unieke aanpak, waarbij ze creativiteit, technologie en data combineren om op maat gemaakte oplossingen te leveren die perfect aansluiten bij de behoeften van hun klanten. Hun expertise omvat onder andere het ontwikkelen van e-commerce platforms, optimaliseren van digitale strategieën, en creëren van innovatieve digitale ervaringen.
